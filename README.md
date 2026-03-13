@@ -18,6 +18,13 @@
 * **Premium UI/UX:** A deep dark mode design featuring glassmorphism (frosted UI cards), pulsing neon accents, and fluid Framer Motion animations.
 
 ---
+## Screenshots 
+
+![ss1](./images/ss1.png)
+![ss2](./images/ss2.png)
+![ss3](./images/ss3.png)
+![ss4](./images/ss4.png)
+![ss5](./images/ss5.png)
 
 ## Prerequisites
 
