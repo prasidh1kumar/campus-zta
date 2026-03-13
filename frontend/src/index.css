@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&family=Geist:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-navy-deep text-slate-300 antialiased overflow-x-hidden;
+    font-family: 'Geist', 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  /* Geometric secure network grid background */
+  .bg-grid-pattern {
+    background-image: 
+      linear-gradient(to right, rgba(56, 189, 248, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(56, 189, 248, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: center center;
+  }
+
+  .glass-card {
+    @apply bg-navy-card/60 backdrop-blur-xl border border-border-glass shadow-[0_8px_32px_rgba(0,0,0,0.5)] relative overflow-hidden;
+  }
+
+  .btn-neon {
+    @apply w-full bg-neon-blue text-navy-deep font-semibold tracking-wide py-3 px-4 rounded-xl 
+           transition-all duration-300 hover:bg-[#7dd3fc] active:scale-[0.98] 
+           disabled:opacity-50 disabled:cursor-not-allowed shadow-[0_0_15px_rgba(56,189,248,0.4)]
+           hover:shadow-[0_0_25px_rgba(56,189,248,0.6)];
+  }
+
+  .btn-ghost {
+    @apply text-xs bg-navy-card hover:bg-navy-card-hover text-slate-400 hover:text-white 
+           px-4 py-2.5 rounded-lg transition-colors border border-border-glass active:scale-[0.98];
+  }
+
+  .input-neon {
+    @apply w-full bg-navy-deep/80 border border-border-glass rounded-xl px-4 py-3 
+           text-white placeholder-slate-500 focus:outline-none focus:border-neon-blue focus:ring-1 focus:ring-neon-blue 
+           transition-all duration-300 shadow-inner;
+  }
+}
+
+.terminal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.terminal-scroll::-webkit-scrollbar-track {
+  background: rgba(2, 6, 23, 0.5); /* navy-deep */
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(30, 41, 59, 0.8); /* slate-800 */
+  border-radius: 4px;
+}
+
+.terminal-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 0.8); /* slate-600 */
+}
