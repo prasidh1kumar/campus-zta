@@ -1,13 +1,13 @@
 # Campus ZTA (Zero Trust Architecture)
 **The Gateway to the Enclave**  
 
-A premium, cloud-based Campus Companion application built around the principles of Zero Trust Network Architecture ("Never Trust, Always Verify").
+   A premium, cloud-based Campus Companion application built around the principles of Zero Trust Network Architecture ("Never Trust, Always Verify").
 
-This system demonstrates a highly secure, conceptually air-gapped environment featuring role-based dashboards, encrypted file storage, and real-time threat monitoring.
+   This system demonstrates a highly secure, conceptually air-gapped environment featuring role-based dashboards, encrypted file storage, and real-time threat monitoring.
 
 ---
 
-## 🚀 Features
+## Features
 
 * **Identity Verification Portal:** A simulated, multi-step ZTA handshake that verifies user identity, device integrity, and establishes a secure tunnel before granting access.
 * **Role-Based Enclaves:** 
@@ -19,14 +19,14 @@ This system demonstrates a highly secure, conceptually air-gapped environment fe
 
 ---
 
-## 🛠️ Prerequisites
+## Prerequisites
 
 1. **Node.js** (v18+ recommended)
 2. **MongoDB** (A cloud connection string via MongoDB Atlas, or a local instance running on port 27017).
 
 ---
 
-## 📦 Installation & Setup
+##  Installation & Setup
 
 ### 1. The Backend (Node.js & Express)
 The backend manages the ZTA middleware, identity store, and file vault.
